@@ -43,3 +43,5 @@ A stock 3.3.5a `Wow.exe` will crash or ignore custom `.mpq` archives unless sign
 
 ## Disclaimer
 This is a client-side cosmetic model swap for educational and private-server use. Always check your server's rules regarding client modifications before using custom MPQs online.
+<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/d27c7048-4319-4e23-9228-6365e6940aa9" />
+<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/f5f13e64-2c88-4db9-9635-e6ab7aa927e8" />
